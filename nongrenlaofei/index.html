@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农人老肥_山野手工美食_农家好物直供</title>
+<meta name="description" content="农人老肥是扎根山野的农家品牌，专注手工美食、当季农产品与乡村生活记录，提供可溯源好物与真实乡野体验。">
+<meta name="keywords" content="农人老肥,山野手工美食,农家好物直供,乡村生活,农产品溯源">
+<link rel="canonical" href="https://www.nongrenlaofei.example/">
+<meta property="og:title" content="农人老肥_山野手工美食_农家好物直供">
+<meta property="og:description" content="农人老肥：把山里的风味与踏实日子，装进每一份农家好物。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"农人老肥",
+  "description":"农人老肥是扎根山野的农家品牌，专注手工美食、当季农产品与乡村生活记录。",
+  "url":"https://www.nongrenlaofei.example/",
+  "logo":"https://www.nongrenlaofei.example/logo.png",
+  "foundingDate":"2016-04-18",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"浙江","addressLocality":"山区乡野"},
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"hello@nongrenlaofei.example"}
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-deep:#1e4734;
+  --brand-soft:#e7f0ea;
+  --accent:#d98a2b;
+  --accent-soft:#fdf1e2;
+  --ink:#1c2a24;
+  --muted:#5b6b63;
+  --line:#d8e2dc;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,71,52,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(47,107,79,.28);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-deep);
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:999px;font-size:.95rem;font-weight:600;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(30,71,52,.92),rgba(47,107,79,.82)),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  color:#fff;
+  padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.08em;
+}
+.hero h1{margin:.9rem 0 .8rem;font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.22;letter-spacing:.01em}
+.hero p{margin:0 0 1.6rem;max-width:34em;color:#e6f0ea;font-size:clamp(.98rem,2.4vw,1.08rem)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,138,43,.35)}
+.btn-primary:hover{background:#c57a1f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.25rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .75rem;color:#fff}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;margin:0;font-size:.92rem}
+.hero-card dt{color:var(--accent-soft);font-weight:700}
+.hero-card dd{margin:0;color:#eaf3ee}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:2rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.7rem;color:var(--accent)}
+.hero-stats span{font-size:.85rem;color:#d6e6dd}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3.6vw,2.15rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:#eef4f0}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:4/3;object-fit:cover}
+.about-text h3{font-size:1.15rem;margin:1.4rem 0 .4rem;color:var(--brand-deep)}
+.about-text p{margin:0 0 .9rem;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.fact strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+.fact span{font-size:.85rem;color:var(--muted)}
+
+/* Filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto}
+.search-box input{
+  width:min(280px,60vw);padding:.5rem 2.2rem .5rem 1rem;border:1px solid var(--line);
+  border-radius:999px;background:var(--card);color:var(--ink);font-size:.92rem;
+}
+.search-box::after{content:"🔍";position:absolute;right:.7rem;top:50%;transform:translateY(-50%);font-size:.85rem;pointer-events:none;opacity:.6}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:var(--accent);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.4;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.3rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;color:var(--muted);transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.like-count{font-variant-numeric:tabular-nums}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.8rem 1.2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.73rem;top:.35rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.04rem;color:var(--brand-deep)}
+.timeline time{font-size:.85rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.3rem 0 0;font-size:.93rem;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+
+/* Quote */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(2rem,5vw,3.2rem);text-align:center;
+}
+.quote-band blockquote{margin:0 auto 1.2rem;max-width:44ch;font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.6}
+.quote-band cite{font-style:normal;font-size:.92rem;color:#cfe3d8}
+
+/* Contact / CTA */
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.contact-card p{color:var(--muted);margin:0 0 1rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;font-size:.94rem}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--muted)}
+.contact-list li strong{color:var(--brand-deep);min-width:5.5rem}
+
+/* Footer */
+.site-footer{background:#16241d;color:#c5d6cc;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer p{margin:0 0 .8rem;font-size:.92rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem}
+.site-footer a{color:#c5d6cc}
+.site-footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:3rem;height:3rem;border-radius:50%;border:1px solid var(--brand);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.back-top:hover{background:var(--brand);color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,16px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(22,36,29,.6);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-overlay.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.2rem}
+.modal p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:2.1rem;height:2.1rem;border-radius:50%;font-size:1.1rem;line-height:1;
+}
+.modal form{display:grid;gap:.8rem}
+.modal label{font-size:.88rem;font-weight:700;color:var(--brand-deep);display:grid;gap:.3rem}
+.modal input,.modal textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;color:var(--ink);width:100%;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal .btn{padding:.68rem 1.3rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 24px rgba(30,71,52,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px;font-size:1rem}
+  .header-inner{position:relative}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .facts{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .grid-cards{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="农人老肥 首页">
+      <span class="logo-mark" aria-hidden="true">老肥</span>
+      <span>农人老肥</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于老肥</a></li>
+        <li><a href="#goods">山野好物</a></li>
+        <li><a href="#stories">乡野手记</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">山野风味 · 农家手作 · 可溯源</span>
+      <h1 id="hero-title">农人老肥：把山里的风味，做成能放进厨房的踏实日子</h1>
+      <p>农人老肥扎根乡野山水之间，跟着节气种、跟着时令收，用柴火、陶坛与日光保存食物最本真的味道。我们做山野手工美食，也做农家好物直供，让每一份发出山门的食材，都能查到它出生在哪片坡地。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#goods">看看当季好物</a>
+        <a class="btn btn-ghost" href="#about">认识老肥的故事</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div role="listitem"><strong>10 年</strong><span>扎根山野</span></div>
+        <div role="listitem"><strong>36 款</strong><span>手工风味</span></div>
+        <div role="listitem"><strong>128 户</strong><span>合作农家</span></div>
+        <div role="listitem"><strong>96.4%</strong><span>回访好评</span></div>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="当季农事速览">
+      <h2>当季农事速览（12 月）</h2>
+      <dl>
+        <dt>正在采收</dt>
+        <dd>高山霜打白萝卜、越冬白菜、红心蜜薯</dd>
+        <dt>正在晾晒</dt>
+        <dd>番薯干、笋干、干豆角、山茶籽</dd>
+        <dt>正在发酵</dt>
+        <dd>红曲米酒、酸菜坛、农家酱豆</dd>
+        <dt>山门发货</dt>
+        <dd>每周二、周五清晨集中打包</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=60" alt="农人老肥在清晨的山坡田地里查看越冬蔬菜长势" loading="lazy">
+    </div>
+    <div class="about-text">
+      <div class="section-head">
+        <span class="tag">品牌故事</span>
+        <h2 id="about-title">从一亩三分坡地开始，农人老肥只做一件事</h2>
+        <p>把好东西做实，把做法讲清，把日子过慢一点。</p>
+      </div>
+      <p>农人老肥不是一个遥远的名字。它最初是山坳里的一间土屋、两口陶坛和一辆旧三轮车。守着这片坡地的人明白，山里的好东西不靠吆喝，靠的是霜降后的甜、晾晒透的香、坛子里慢慢长出来的酸和鲜。</p>
+      <p>所以我们的农家好物直供，尽量省掉中间环节：从农户地头收，在自家小院分级、挑拣、打包，再直接发到城市餐桌。每批货都记着采收日期、坡地编号和加工人，我们叫它“山野身份证”。</p>
+      <h3>一、跟着节气走，而不是跟着日历走</h3>
+      <p>山里的时令比城里慢半拍。霜打过的萝卜才甜，冻过几个晚上的菜心才脆。农人老肥坚持按节气采收，宁可少发几件，也不提前三天抢市场。</p>
+      <h3>二、手作不追求整齐，只追求对味</h3>
+      <p>山野手工美食的妙处在于不完全一致。同样的番薯干，向阳坡的偏糯，背阴坡的偏韧；同样的辣酱，不同年份的豆子发酵出的香气也不一样。这种差异，我们把它当作诚实。</p>
+      <div class="facts">
+        <div class="fact"><strong>全程可溯</strong><span>每件商品对应坡地与采收批次</span></div>
+        <div class="fact"><strong>小批现做</strong><span>不设大仓囤货，做完即发</span></div>
+        <div class="fact"><strong>农家直供</strong><span>合作社农户按约定标准种养</span></div>
+        <div class="fact"><strong>少添少加</strong><span>尽量只保留食材与盐、糖、曲</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="goods" class="alt" aria-labelledby="goods-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">当季精选</span>
+      <h2 id="goods-title">农人老肥的山野好物，按你的口味慢慢挑</h2>
+      <p>点选标签或输入关键词筛选，看看这一季从山门寄出的手工美食与农家食材。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-filter="handmade" aria-pressed="false">手工美食</button>
+      <button class="chip" type="button" data-filter="fresh" aria-pressed="false">当季鲜货</button>
+      <button class="chip" type="button" data-filter="dry" aria-pressed="false">晾晒干货</button>
+      <button class="chip" type="button" data-filter="brew" aria-pressed="false">发酵风味</button>
+      <label class="search-box" style="margin-left:auto">
+        <span class="skip">搜索好物</span>
+        <input type="search" id="goodsSearch" placeholder="搜索好物，如萝卜、酱、笋" aria-label="搜索山野好物">
+      </label>
+    </div>
+
+    <div class="grid-cards" id="goodsGrid">
+
+      <article class="card" data-cat="handmade" data-name="霜打白萝卜干 农家手作">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=800&q=60" alt="农人老肥手作的霜打白萝卜干，竹匾上晾晒成条" loading="lazy">
+          <span class="badge">当季</span>
+        </div>
+        <div class="card-body">
+          <h3>霜打白萝卜干</h3>
+          <p>高山坡地白萝卜经初霜后采收，切条风干再回缸，入锅一炒就香，煮汤也甜。</p>
+          <div class="card-meta"><span>手工晾晒</span><span>250g / 袋</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="dry" data-name="山野笋干 炭烘鲜笋">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=60" alt="农人老肥炭烘笋干特写，色泽金黄、纤维清晰" loading="lazy">
+          <span class="badge">热销</span>
+        </div>
+        <div class="card-body">
+          <h3>炭烘笋干</h3>
+          <p>春笋采后不过夜，清洗蒸软，炭火慢烘。泡发后柔韧有嚼劲，烧肉、炖鸡皆宜。</p>
+          <div class="card-meta"><span>炭烘工艺</span><span>200g / 袋</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">96</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="brew" data-name="红曲米酒 陶坛发酵">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=60" alt="农人老肥陶坛中的红曲米酒，酒液清亮微红" loading="lazy">
+          <span class="badge">限量</span>
+        </div>
+        <div class="card-body">
+          <h3>陶坛红曲米酒</h3>
+          <p>用当季糯米与红曲入坛，低温慢酿四十天。微甜带香，做菜提鲜、温饮皆可。</p>
+          <div class="card-meta"><span>发酵风味</span><span>500ml / 坛</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">74</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fresh" data-name="红心蜜薯 坡地现挖">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=800&q=60" alt="农人老肥坡地现挖的红心蜜薯，切开糖心明显" loading="lazy">
+          <span class="badge">现挖</span>
+        </div>
+        <div class="card-body">
+          <h3>坡地红心蜜薯</h3>
+          <p>沙质坡地种出的蜜薯，蒸后流蜜、烤后起糖，甜味来自地气与日照，不额外加糖。</p>
+          <div class="card-meta"><span>当季鲜货</span><span>2.5kg / 箱</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">156</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="handmade" data-name="农家酱豆 石磨豆酱">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?auto=format&fit=crop&w=800&q=60" alt="农人老肥农家酱豆在陶缸里日晒发酵，酱色红亮" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>日晒农家酱豆</h3>
+          <p>黄豆蒸熟裹曲，陶缸日晒夜露。拌面、蒸鱼、就饭都合适，是山野手工美食里的常备味。</p>
+          <div class="card-meta"><span>手工美食</span><span>300g / 瓶</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">88</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="dry" data-name="干豆角 农家晾晒长豆">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1540468856922-1c30c0e1dce2?auto=format&fit=crop&w=800&q=60" alt="竹竿上晾晒的农家干豆角，颜色深绿带自然纹路" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>农家干豆角</h3>
+          <p>清晨采摘的长豆角，沸水略烫后上架阴干。泡软后焖肉最下饭，久煮不烂。</p>
+          <div class="card-meta"><span>自然晾晒</span><span>200g / 袋</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">63</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fresh" data-name="高山越冬白菜 霜后清甜">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=800&q=60" alt="农人老肥的高山越冬白菜，叶片紧实、菜心饱满" loading="lazy">
+          <span class="badge">霜后</span>
+        </div>
+        <div class="card-body">
+          <h3>高山越冬白菜</h3>
+          <p>高山昼夜温差养的越冬白菜，霜后清甜。清炒、煮豆腐、腌酸菜都合适。</p>
+          <div class="card-meta"><span>当季鲜货</span><span>3 棵 / 箱</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">112</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="brew" data-name="老坛酸菜 少盐发酵">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1524593166156-312f362cada0?auto=format&fit=crop&w=800&q=60" alt="农人老肥的老坛酸菜，坛口压着青石与干净纱布" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>老坛酸菜</h3>
+          <p>山泉水洗净的芥菜入老坛，少盐慢发酵。酸香清亮，煮鱼、炒肉、做酸菜面都爽快。</p>
+          <div class="card-meta"><span>发酵风味</span><span>400g / 袋</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="like-count">101</span></button>
+            <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p id="noResult" class="empty-state" style="display:none">没有找到匹配的山野好物，换个关键词试试，比如“萝卜”“酱”“笋”。</p>
+  </div>
+</section>
+
+<section id="stories" aria-labelledby="stories-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">乡野手记</span>
+      <h2 id="stories-title">农人老肥的乡野手记：一年四季的农事与风味</h2>
+      <p>从霜降到梅雨，山里的每一件小事，最后都会落到餐桌上。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-01">12 月初 · 霜降之后</time>
+        <h3>第一茬霜打萝卜下地，甜度开始走高</h3>
+        <p>夜里的白霜让萝卜把淀粉慢慢转成糖。农人老肥的采收标准很简单：掰开看断面，中心半透明才算到位。这一批萝卜大部分进了晾晒场，剩下的小个儿留给腌坛。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-18">10 月中 · 晾晒季</time>
+        <h3>竹匾排满小院，番薯干开始上架</h3>
+        <p>晴好天气是山野手工美食最难得的帮手。红心蜜薯蒸透去皮，切条摊在竹匾上，白天翻三次，晚上收进屋里。三日后糖分被风收住，嚼起来才有韧劲。</p>
+      </li>
+      <li>
+        <time datetime="2026-07-06">7 月初 · 小暑</time>
+        <h3>老坛酸菜起坛，酸香出了院门</h3>
+        <p>历时两个月的少盐发酵结束，开坛时有清楚的酸气而不刺鼻。这一坛交给合作社里手艺最稳的三位大婶分装，每袋都贴了发酵起始日。</p>
+      </li>
+      <li>
+        <time datetime="2026-04-09">4 月上旬 · 谷雨前</time>
+        <h3>春笋抢在雨头前的十八小时</h3>
+        <p>笋子最怕拖，采下不过夜。凌晨上山、午前洗净、傍晚进炭窑，这是农人老肥做炭烘笋干十年没改过的节奏。慢工出好笋，也出得住这份事业。</p>
+      </li>
+      <li>
+        <time datetime="2023-11-20">2023 年 11 月 · 品牌升级</time>
+        <h3>从“老肥的小院”到“农人老肥”</h3>
+        <p>名字换了，做法没换。我们把山野身份证做成每件商品的固定动作，也开始带着合作农户一起记录采收批次，让农家好物直供不只是省环节，更是可追溯。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="craft" class="alt" aria-labelledby="craft-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">做法公开</span>
+      <h2 id="craft-title">山野手工美食怎么做：老肥的四道笨办法</h2>
+      <p>不追求快，也不回避麻烦。做法公开，是为了让味道可以被理解。</p>
+    </div>
+    <div class="grid-cards">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=60" alt="农人老肥在田间记录采收批次与坡地编号" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>一、田间分批，不混采收</h3>
+          <p>同一片坡地也分早午两批采。农人老肥给每批编号、记下日期与天气，这样一旦风味有差，也能说得清楚来自哪里。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=60" alt="农人老肥在竹匾前翻晒食材，阳光下查看干度" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>二、天晒为主，阴干为辅</h3>
+          <p>日晒给香气，阴干保颜色。晾晒不是把东西晒干就好，翻动的次数、收架的时间，都决定了成品的口感。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=60" alt="农人老肥陶坛发酵的小院角落，坛口盖布压石" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>三、陶坛发酵，少盐慢酿</h3>
+          <p>发酵靠时间不靠添加剂。盐量压低，发酵期拉长，坛口只盖干净纱布与青石，让山里的微生物按自己的节奏工作。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=800&q=60" alt="农人老肥在清晨装筐准备发往城里的农家好物" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>四、清晨打包，当日出山</h3>
+          <p>周一收、周二发，周五再发一次。每箱放一张溯源小卡，写着地号、采收日与建议吃法，也提醒收货后怎么存放。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="quote-title">
+  <div class="wrap">
+    <div class="quote-band">
+      <h2 id="quote-title" style="position:absolute;left:-9999px">农人老肥品牌主张</h2>
+      <blockquote>“我们不种着急的东西，也不卖着急的味道。山里的好东西，值得等一等。”</blockquote>
+      <cite>—— 农人老肥 · 创始人老肥</cite>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2 id="faq-title">关于农人老肥，你可能想问的几件事</h2>
+      <p>发货、溯源、保存与团购，都在这儿说清楚。</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>农人老肥的农家好物直供，多久发一次货？</summary>
+        <p>山门集中发货固定在每周二、周五清晨。遇连续雨天或霜冻，我们会推迟一到两天，避免鲜货在路上闷坏，并在商品页同步更新发货时间。</p>
+      </details>
+      <details>
+        <summary>“山野身份证”上能看到哪些信息？</summary>
+        <p>每件商品卡片上标注坡地编号、采收或制作日期、加工人代号，以及建议的保存方式。收到货后可按编号在售后通道查询对应批次。</p>
+      </details>
+      <details>
+        <summary>山野手工美食没有统一形状，是质量问题吗？</summary>
+        <p>不是。手工晾晒与陶坛发酵本来就会随天气、年份产生差异，色调、长短、干度略有不同是正常的。农人老肥把这种差异视为真实，而非瑕疵。</p>
+      </details>
+      <details>
+        <summary>鲜货收到后有磕碰或个别坏果怎么处理？</summary>
+        <p>拍照留存后联系客服，按比例补发或退款。我们更建议收货当天开箱，鲜货在外箱里多待一天，损耗就会增加。</p>
+      </details>
+      <details>
+        <summary>企业团购、礼盒与农场体验可以定制吗？</summary>
+        <p>可以。团购按 20 件起做专属装箱单；礼盒可搭配干笋、酱豆与米酒；农场体验按季节开放采摘与晾晒观摩，需提前一周预约。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt" aria-labelledby="contact-title">
+  <div class="wrap cta-grid">
+    <div class="contact-card">
+      <div class="section-head" style="margin-bottom:1rem">
+        <span class="tag">一起做事</span>
+        <h2 id="contact-title">聊聊订单、合作或来山里住两天</h2>
+        <p>留下你的想法，农人老肥会在两个工作日内回复。</p>
+      </div>
+      <ul class="contact-list">
+        <li><strong>发货地</strong><span>山区乡野 · 老肥小院打包间</span></li>
+        <li><strong>发货日</strong><span>每周二、周五清晨</span></li>
+        <li><strong>售后时间</strong><span>每日 8:30 — 20:30</span></li>
+        <li><strong>体验预约</strong><span>采摘季与晾晒季开放，需提前一周</span></li>
+      </ul>
+      <div class="btn-row" style="margin-top:1.4rem">
+        <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn" type="button" id="shareBtn" style="border:1px solid var(--brand);color:var(--brand-deep);background:#fff">分享给朋友</button>
+      </div>
+    </div>
+    <div class="contact-card">
+      <h3 style="margin:0 0 .6rem;color:var(--brand-deep)">当季热推组合</h3>
+      <p>霜降套餐：霜打白萝卜干 1 袋 + 高山越冬白菜 1 箱 + 炭烘笋干 1 袋，附一张山野身份证与三道家常做法卡。</p>
+      <p>年味组合：日晒农家酱豆 1 瓶 + 老坛酸菜 1 袋 + 陶坛红曲米酒 1 坛，适合小家庭腊月备菜。</p>
+      <p>农人老肥坚持小批现做，组合装数量有限，售完等下个节气再补。</p>
+      <button class="btn btn-primary" type="button" id="favAllBtn" style="margin-top:.4rem">一键收藏所有在售好物</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>农人老肥</h3>
+        <p>扎根山野的农家品牌，专注山野手工美食与当季农产品。跟着节气种、跟着时令收，把能讲清来处的好物送到城市厨房。</p>
+        <p>关键词：农人老肥 · 山野手工美食 · 农家好物直供</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于老肥</a></li>
+          <li><a href="#goods">山野好物</a></li>
+          <li><a href="#stories">乡野手记</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>当季提醒</h3>
+        <ul>
+          <li>12 月采收：白萝卜、越冬白菜、红心蜜薯</li>
+          <li>12 月晾晒：番薯干、笋干、干豆角</li>
+          <li>12 月发货：周二、周五清晨</li>
+          <li><a href="#contact">体验预约与团购咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 农人老肥 · 山野里的踏实日子</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-overlay" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="reportTitle">反馈与报错</h3>
+    <p>发现好物信息有误，或想提一条农事建议？填在这里，我们会认真看。</p>
+    <form id="reportForm">
+      <label>反馈类型
+        <select name="type" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit">
+          <option>商品信息有误</option>
+          <option>发货与售后</option>
+          <option>农事建议</option>
+          <option>合作与团购</option>
+        </select>
+      </label>
+      <label>你的留言
+        <textarea name="msg" required placeholder="请简要描述你的问题或建议"></textarea>
+      </label>
+      <div><button class="btn btn-primary" type="submit">提交反馈</button></div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var secIds = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+  var sections = secIds.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#goodsGrid .card'));
+  var searchInput = document.getElementById('goodsSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  function bindLike(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        countEl.textContent = n - 1;
+        btn.firstChild.textContent = '♡';
+      }else{
+        btn.classList.add('on');
+        countEl.textContent = n + 1;
+        btn.firstChild.textContent = '♥';
+        toast('已为这份山野风味点赞');
+      }
+    });
+  }
+  function bindFav(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.lastChild.textContent = on ? ' 已收藏' : ' 收藏';
+      btn.firstChild.textContent = on ? '★' : '☆';
+      toast(on ? '已加入你的山野清单' : '已从清单移除');
+    });
+  }
+  document.querySelectorAll('.like-btn').forEach(bindLike);
+  document.querySelectorAll('.fav-btn').forEach(bindFav);
+
+  var favAllBtn = document.getElementById('favAllBtn');
+  if(favAllBtn){
+    favAllBtn.addEventListener('click', function(){
+      var allBtnOn = Array.prototype.every.call(document.querySelectorAll('.fav-btn'), function(b){ return b.classList.contains('on'); });
+      document.querySelectorAll('.fav-btn').forEach(function(b){
+        if(allBtnOn){
+          b.classList.remove('on');
+          b.lastChild.textContent = ' 收藏';
+          b.firstChild.textContent = '☆';
+        }else{
+          b.classList.add('on');
+          b.lastChild.textContent = ' 已收藏';
+          b.firstChild.textContent = '★';
+        }
+      });
+      toast(allBtnOn ? '已清空山野清单' : '已收藏所有在售好物');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('链接已复制，去分享这份乡野味道吧'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      }else{
+        fallbackCopy(url, done);
+      }
+    });
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ toast('请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title:'农人老肥 · 山野好物', text:'农人老肥的山野手工美食与农家好物直供', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        toast('可复制本页链接，分享给朋友');
+      }
+    });
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('reportModal');
+  var openBtns = document.querySelectorAll('[data-open-report]');
+  openBtns.forEach(function(b){ b.addEventListener('click', function(){ modal.classList.add('open'); }); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+  var reportForm = document.getElementById('reportForm');
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      modal.classList.remove('open');
+      reportForm.reset();
+      toast('反馈已收到，感谢你的认真');
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
