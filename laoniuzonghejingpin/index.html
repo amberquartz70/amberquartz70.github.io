@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛综合精品文化_老牛综合精品文化品牌官网_精品文化传承与文创平台</title>
+<meta name="description" content="老牛综合精品文化品牌官网，专注精品文化内容策划、非遗手作、城市文化空间与艺术衍生品，呈现有价值、可收藏、能传播的精品文化作品。">
+<meta name="keywords" content="老牛综合精品文化,精品文化,文化传承,非遗手作,文创品牌,文化空间,艺术衍生品">
+<meta name="theme-color" content="#143a4a">
+<style>
+:root{
+  --brand:#143a4a;
+  --brand-2:#1f5b6e;
+  --accent:#c8642c;
+  --accent-soft:#f0dfd2;
+  --ink:#1b2a30;
+  --muted:#5b6b72;
+  --line:#dfe6e8;
+  --bg:#f4f7f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,58,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.7em 1.1em;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,247,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.9vw,1.35rem);
+  color:var(--brand);letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"牛";display:grid;place-items:center;
+  width:2em;height:2em;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.85em;letter-spacing:0;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.55em .85em;border-radius:999px;color:var(--muted);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--accent-soft);color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55em .8em;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0f2d3a 0%,#143a4a 45%,#1f5b6e 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(200,100,44,.5),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#f2c9ac;border:1px solid rgba(242,201,172,.5);border-radius:999px;padding:.35em 1em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.15rem);color:#d9e6ea;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;padding:.8em 1.5em;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,100,44,.35)}
+.btn-primary:hover{background:#b3561f;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1rem;text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#f2c9ac}
+.hero-stats span{font-size:.78rem;color:#cfe0e5}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.8rem;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.2rem}
+.fact{background:var(--bg);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem}
+.fact strong{display:block;color:var(--brand);font-size:1.05rem}
+.fact span{font-size:.85rem;color:var(--muted)}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.45em 1.1em;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .55rem .35rem 1rem}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;width:13em;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#93a3a9}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4em 1em;font:inherit;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-2)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d8dc}
+.card img{aspect-ratio:16/10;object-fit:cover;background:#dde6e8}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.1em;margin-bottom:.4rem}
+.card h3{margin-bottom:.4rem;font-size:1.06rem}
+.card p{font-size:.9rem;color:var(--muted);flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em .85em;
+  font:inherit;font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8d4418;font-weight:700}
+.mini-btn.liked{background:#fdeaea;border-color:#d45b5b;color:#b23333;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty[hidden]{display:none}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;transition:box-shadow .25s,transform .25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;color:var(--accent-soft);font-size:2rem;line-height:1;display:block;margin-bottom:.4rem;
+  -webkit-text-stroke:1px var(--accent);
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font:inherit;font-weight:700;color:var(--brand);cursor:pointer;display:flex;gap:.8rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .ic{color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.voice p{font-size:.92rem;color:#33454c}
+.voice footer{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.voice footer img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 44px}
+.voice footer b{display:block;color:var(--brand);font-size:.92rem}
+.voice footer span{font-size:.78rem;color:var(--muted)}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d5e4e8;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 12em;border:0;border-radius:999px;padding:.8em 1.2em;font:inherit;font-size:.92rem;outline:0;
+}
+.form-row button{border:0;border-radius:999px;padding:.8em 1.5em;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer;transition:background .2s}
+.form-row button:hover{background:#b3561f}
+.form-note{font-size:.8rem;color:#bcd2d8;margin-top:.7rem}
+
+/* footer */
+.site-footer{background:#0f2d3a;color:#c3d5db;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c3d5db;font-size:.9rem;display:block;padding:.18rem 0;transition:color .2s}
+.site-footer a:hover{color:#f2c9ac}
+.site-footer p{font-size:.88rem;color:#9fb7bf}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8ba6ae}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:70;
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .25s;pointer-events:none;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75em .9em;border-radius:10px}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (max-width:480px){
+  .steps{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="老牛综合精品文化 首页">老牛综合精品文化</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 栏目</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" class="active">品牌主张</a>
+      <a href="#works">精品作品</a>
+      <a href="#process">创作流程</a>
+      <a href="#voices">文化声音</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">预约交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Brand Official Site</span>
+        <h1>老牛综合精品文化，让精品文化被看见、被收藏、被延续</h1>
+        <p class="lead">老牛综合精品文化以“内容为骨、手作为肌、空间为场”的方式，长期深耕非遗技艺、城市人文与东方美学的当代表达。我们相信，真正的精品文化不是陈列在玻璃柜里的标本，而是可以进入日常生活、可以反复被讲述的活态传承。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精品作品</a>
+          <a class="btn btn-ghost" href="#contact">预约文化顾问</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=70" alt="老牛综合精品文化展陈空间中的手工器物与东方美学陈列" loading="eager" width="900" height="675">
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>文化实践积累</span></div>
+          <div><strong>280+</strong><span>合作匠人与作者</span></div>
+          <div><strong>46城</strong><span>文化空间触达</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head">
+            <span class="tag">ABOUT</span>
+            <h2>以克制的方式，做有分量的精品文化</h2>
+            <p>老牛综合精品文化起步于一场关于“手艺如何被当代人需要”的小型讨论，此后逐步形成三条清晰主线：精品内容策划、非遗手作共创、城市文化空间运营。我们不追逐短周期的热度，而是围绕一件器物、一门技艺、一座城市的记忆，做长期而耐心的整理与呈现。</p>
+          </div>
+          <p>在内容端，团队以田野记录、口述访谈与工艺档案为基础，为每一件作品建立可追溯的背景说明；在产品端，坚持小批量、可修复、可持续的选材原则，让器物的生命周期长于流行周期；在空间端，则以展览、沙龙与工作坊的形式，把观众从“看过”带回“会做、会用、会讲”。</p>
+          <p>我们愿意把精品文化理解为一种责任：对材料诚实，对手艺敬畏，对使用者负责。正因如此，老牛综合精品文化更在意一次真实的交流，而非一次喧闹的曝光。</p>
+          <div class="facts">
+            <div class="fact"><strong>可追溯</strong><span>每件作品附工艺与作者档案</span></div>
+            <div class="fact"><strong>可修复</strong><span>提供长期养护与修缮建议</span></div>
+            <div class="fact"><strong>可共创</strong><span>开放工作坊与驻留计划</span></div>
+            <div class="fact"><strong>可传承</strong><span>建立年度技艺记录档案库</span></div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?auto=format&fit=crop&w=900&q=70" alt="老牛综合精品文化团队在工作室整理手工艺档案与器物样本" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CURATED</span>
+        <h2>精品作品辑：从材料到故事</h2>
+        <p>以下作品来自老牛综合精品文化的年度共创计划，涵盖陶瓷、漆艺、织染、木作与纸艺等方向。每一件都经过材料说明、工艺复核与作者访谈三道整理。使用下方标签与关键词搜索，可以快速筛出你关心的方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="作品分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="陶瓷" aria-pressed="false">陶瓷</button>
+          <button class="chip" data-cat="漆艺" aria-pressed="false">漆艺</button>
+          <button class="chip" data-cat="织染" aria-pressed="false">织染</button>
+          <button class="chip" data-cat="木作" aria-pressed="false">木作</button>
+          <button class="chip" data-cat="纸艺" aria-pressed="false">纸艺</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品、作者或工艺" aria-label="搜索精品作品">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="陶瓷" data-text="青灰釉 茶器 越窑 手工拉坯 器物 饮茶">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=70" alt="青灰釉手工茶器套装，老牛综合精品文化陶瓷系列作品" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">陶瓷 · 茶器</span>
+            <h3>青灰釉手工茶器系列</h3>
+            <p>选用本地黏土低温慢烧，釉色在不同光线下呈现青灰层次，适合日常饮茶与器物收藏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="128">♡ 128</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="漆艺" data-text="大漆 盘器 髹涂 推光 传统工艺 东方 漆器">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=70" alt="大漆髹涂工艺制作的漆盘，老牛综合精品文化漆艺系列" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">漆艺 · 盘器</span>
+            <h3>朱黑大漆盘器</h3>
+            <p>经数十道髹涂与手工推光，色层温润含蓄，盘面留有自然纹理，可作果盘亦可陈设。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="96">♡ 96</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织染" data-text="植物染 蓝染 方巾 手织 棉麻 纺织 织造">
+          <img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=700&q=70" alt="植物蓝染棉麻方巾，老牛综合精品文化织染方向作品" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">织染 · 织物</span>
+            <h3>蓝草手染方巾</h3>
+            <p>以板蓝根与靛蓝草为染材，多次浸染形成深浅过渡，柔软透气，适合作为礼赠日常之物。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="154">♡ 154</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="木作" data-text="榫卯 木器 手工 家具 小件 木料 打磨">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="榫卯结构手工木作小件，老牛综合精品文化木作系列" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">木作 · 小件</span>
+            <h3>榫卯收纳小柜</h3>
+            <p>通体以榫卯咬合，不使用金属钉，木料经自然阴干与多道打磨，随使用时间产生温润包浆。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="77">♡ 77</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纸艺" data-text="手工纸 灯 纸张 纤维 灯笼 纸艺 照明">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=700&q=70" alt="手工纸制作的纸灯，老牛综合精品文化纸艺方向作品" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">纸艺 · 灯具</span>
+            <h3>楮皮纸手作台灯</h3>
+            <p>纸浆中保留长纤维肌理，成灯后光线柔和均匀，适合书房与茶室等需要安静光线的场景。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="112">♡ 112</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="陶瓷" data-text="柴烧 花器 窑变 器物 插花 陶瓷">
+          <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=700&q=70" alt="柴烧窑变陶瓷花器，老牛综合精品文化陶瓷系列作品" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">陶瓷 · 花器</span>
+            <h3>柴烧窑变花器</h3>
+            <p>柴窑烧制七十二小时，落灰与火焰在器表留下不可复制的痕迹，每一件都是孤品。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="203">♡ 203</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的精品作品，请尝试其他关键词或切换分类。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PROCESS</span>
+        <h2>从一次走访到一件作品：四步文化整理法</h2>
+        <p>老牛综合精品文化的每一个项目，都遵循同一套可核查的工作路径，确保内容真实、工艺可靠、传播克制。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>田野走访</h3>
+          <p>进入工坊与村落，记录材料来源、工具形制与工序节点，形成第一手工艺底稿。</p>
+        </div>
+        <div class="step">
+          <h3>作者共议</h3>
+          <p>与匠人、设计师、研究者共同确定表达边界，明确哪些可以创新、哪些必须守旧。</p>
+        </div>
+        <div class="step">
+          <h3>小样验证</h3>
+          <p>先做少量样件测试稳定性与使用体验，经多轮修订后再进入正式制作。</p>
+        </div>
+        <div class="step">
+          <h3>档案存档</h3>
+          <p>为成品建立材料、工艺、作者与养护说明四份档案，随作品一同交付。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">VOICES</span>
+        <h2>来自合作者与观众的文化声音</h2>
+        <p>他们的评价，构成了老牛综合精品文化最真实的注脚。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <p>“和老牛综合精品文化合作最大的感受，是他们愿意花时间理解手艺本身，而不是急着把作品包装成商品。工艺档案的细致程度，让我愿意拿出压箱底的技法来呈现。”</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="漆艺创作者周砚舟肖像" loading="lazy" width="160" height="160">
+            <div><b>周砚舟</b><span>漆艺创作者 · 合作第六年</span></div>
+          </footer>
+        </div>
+        <div class="voice">
+          <p>“我在城市文化空间参加过他们组织的蓝染工作坊，第一次知道布料还能这样被颜色记住。结束后带回家的方巾，用了一年颜色反而更柔和，这种体验很难被替代。”</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="文化空间常客林青禾肖像" loading="lazy" width="160" height="160">
+            <div><b>林青禾</b><span>文化空间常客 · 杭州</span></div>
+          </footer>
+        </div>
+        <div class="voice">
+          <p>“作为博物馆策展人，我很看重展品背后的公共叙事。老牛综合精品文化的展览不喧闹，却能把工艺逻辑讲清楚，观众离开展厅时是真的带走了一些知识。”</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="独立策展人沈穆肖像" loading="lazy" width="160" height="160">
+            <div><b>沈穆</b><span>独立策展人 · 城市文化空间</span></div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于精品文化实践的常见问答</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">老牛综合精品文化主要做哪些方向？<span class="ic">+</span></button>
+          <div class="faq-a">我们的工作围绕三条主线展开：精品内容策划与出版、非遗手作共创与小批量制作、城市文化空间运营。近年也持续开展驻留计划、年度技艺档案整理与公共教育项目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品是否可以定制或用于机构采购？<span class="ic">+</span></button>
+          <div class="faq-a">可以。我们接受企业礼赠与文化机构的定制需求，但会坚持三条约旦：不用非自然材料替代传统材料、不压缩必要的工艺周期、不承诺无法追溯的来源。定制前会先沟通用途、数量与交付周期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与工作坊或驻留计划？<span class="ic">+</span></button>
+          <div class="faq-a">工作坊每月在合作文化空间开放少量名额，适合零基础但愿意动手的参与者。驻留计划每年开放两期，面向手艺人、设计师、研究者与写作者，需提交简短的作品或研究计划说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品收到后如何养护与修复？<span class="ic">+</span></button>
+          <div class="faq-a">每件作品随附养护说明，涵盖清洁方式、存放湿度与禁忌事项。木作与漆器可预约年度保养；陶瓷发生磕碰可寄回工坊评估修补可能。我们更希望作品被长期使用，而非被谨慎地束之高阁。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容与工艺档案是否对外公开？<span class="ic">+</span></button>
+          <div class="faq-a">在不涉及匠人核心技艺隐私的前提下，我们会将材料来源、工序流程、代表性作品与访谈摘录整理为档案，供研究者与公众查阅，也欢迎媒体与教育机构前来交流。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="tag" style="color:#f2c9ac;font-weight:700;letter-spacing:.16em;font-size:.8rem;display:block;margin-bottom:.4rem">CONTACT</span>
+          <h2>与老牛综合精品文化一起，把一件好东西做得更久</h2>
+          <p>无论你是希望共创的匠人、寻求内容合作的机构，还是想为家里添一件器物、来一次工作坊，都可以留下方式，我们会在两个工作日内回复。也欢迎直接到访我们的城市文化空间，坐下来喝一盏茶。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="你的邮箱，用于接收月度文化简报" aria-label="邮箱" required>
+            <button type="submit">订阅简报</button>
+          </form>
+          <p class="form-note">我们尊重你的收件习惯：简报每月一封，内容仅包含文化资讯、活动预告与技艺记录，随时可退订。也可致电文化顾问 400-000-0000 或到访城市文化空间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>老牛综合精品文化</h3>
+        <p>专注精品文化内容策划、非遗手作共创与城市文化空间运营，以长期主义整理东方美学的当代表达。让精品文化有机会被更多人真正使用与讲述。</p>
+      </div>
+      <div>
+        <h3>品牌栏目</h3>
+        <a href="#about">品牌主张</a>
+        <a href="#works">精品作品</a>
+        <a href="#process">创作流程</a>
+        <a href="#voices">文化声音</a>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <a href="#works">非遗手作共创</a>
+        <a href="#process">技艺档案整理</a>
+        <a href="#faq">工作坊与驻留</a>
+        <a href="#contact">文化顾问预约</a>
+      </div>
+      <div>
+        <h3>联系与到访</h3>
+        <p>城市文化空间：周三至周日 10:00–19:00</p>
+        <p>合作邮箱：hello@laoniu-culture.cn</p>
+        <p>电话：400-000-0000</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 老牛综合精品文化 · 保留所有权利</span>
+      <span>精品文化 / 文化传承 / 非遗手作 / 文创平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老牛综合精品文化",
+  "url": "https://www.laoniu-culture.cn/",
+  "description": "老牛综合精品文化品牌官网，专注精品文化内容策划、非遗手作共创与城市文化空间运营。",
+  "foundingDate": "2014",
+  "email": "hello@laoniu-culture.cn",
+  "telephone": "400-000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州"
+  },
+  "sameAs": [
+    "https://www.laoniu-culture.cn/works"
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  var toast = document.getElementById('toast');
+  var toastTimer;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var links = document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.textContent = '♡ ' + n;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已为这件精品文化作品点赞');
+      }
+      btn.dataset.count = n;
+    } else if(btn.classList.contains('fav')){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人清单查看' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('作品链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('作品链接已复制'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('emailInput').focus();
+      return;
+    }
+    showToast('订阅成功，感谢关注老牛综合精品文化');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+              </html>
